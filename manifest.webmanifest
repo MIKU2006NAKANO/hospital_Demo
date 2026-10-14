@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Hospital Regional de Cobán",
+  "short_name": "Hospital Cobán",
+  "description": "Registro y control de visitas del Hospital Regional de Cobán.",
+  "lang": "es-GT",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "/Imagenes/login-logo-hospital-coban.png",
+      "sizes": "300x300",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

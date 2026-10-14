@@ -1,0 +1,73 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "passwordHash": "$2a$10$iE2qVag34GYOXiPMRpI48uyHflOe5bCQgaCp3xoaXKhf0pYTikDp2",
+      "role": "admin",
+      "active": 1,
+      "twoFactorEnabled": 0,
+      "twoFactorSecret": null,
+      "backupCodes": null,
+      "createdAt": "2026-08-18T01:04:46.702Z"
+    },
+    {
+      "id": 2,
+      "username": "recep",
+      "passwordHash": "$2a$10$EQexolvDQV2b7naeiJGtOuF87UH3VBE0k7iwzCRYPOTMdMGpBo9U.",
+      "role": "recepcion",
+      "active": 1,
+      "twoFactorEnabled": 0,
+      "twoFactorSecret": null,
+      "backupCodes": null,
+      "createdAt": "2026-08-18T01:04:46.782Z"
+    },
+    {
+      "id": 3,
+      "username": "testuser",
+      "passwordHash": "$2a$10$lPoGa6kgrqrWcS4dYI5LGuF3E.fushYMSlO/jQ96ovdw4ZGWziOcu",
+      "role": "empleado",
+      "active": 1,
+      "twoFactorEnabled": 0,
+      "twoFactorSecret": null,
+      "backupCodes": null,
+      "createdAt": "2026-08-18T01:07:00.680Z"
+    },
+    {
+      "id": 4,
+      "username": "harol",
+      "passwordHash": "$2a$10$Qm7Ehlkoc3t2a4vOeyB.OOF9ATFzePlectlMEX1tFZy8ojP1ncW0q",
+      "role": "recepcion",
+      "active": 1,
+      "twoFactorEnabled": 0,
+      "twoFactorSecret": null,
+      "backupCodes": null,
+      "createdAt": "2026-08-20T15:24:51.496Z"
+    }
+  ],
+  "qr_consumed": [
+    {
+      "id": 1,
+      "qrId": "qr-test-1787015643536",
+      "consumedAt": "2026-08-18T01:14:03.568Z",
+      "metadata": {
+        "user": "recep",
+        "role": "recepcion",
+        "ip": "::1",
+        "userAgent": "node"
+      }
+    },
+    {
+      "id": 2,
+      "qrId": "qr-test-1787015643536",
+      "consumedAt": "2026-08-18T01:14:03.582Z",
+      "metadata": {
+        "user": "recep",
+        "role": "recepcion",
+        "ip": "::1",
+        "userAgent": "node"
+      }
+    }
+  ],
+  "audit_logs": []
+}

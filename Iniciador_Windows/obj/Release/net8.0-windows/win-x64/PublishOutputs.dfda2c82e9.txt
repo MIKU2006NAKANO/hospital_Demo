@@ -1,0 +1,2 @@
+C:\Users\MIKU\Desktop\hospital_Demo\launcher\publish-autostart\Hospital Demo.pdb
+C:\Users\MIKU\Desktop\hospital_Demo\launcher\publish-autostart\Hospital Demo.exe

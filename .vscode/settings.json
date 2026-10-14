@@ -1,0 +1,10 @@
+{
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/bin": true,
+    "**/obj": true,
+    "**/publish": true,
+    "**/publish-*": true,
+    "**/publicacion_estructura_espanol": true
+  }
+}
